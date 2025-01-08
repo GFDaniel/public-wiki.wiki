@@ -28,11 +28,15 @@ Use - or * to create bullet points.
 
 > "- Item 2"
 
-> "- Sub-item 1"
-
-> "- Sub-item 2"
+> "- Item 3"
 
 
 ### Ordered Lists
 
 Use numbers followed by a period.
+
+> 1. First item
+
+> 2. Second item
+
+> 3. Third item
