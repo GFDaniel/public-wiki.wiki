@@ -6,6 +6,6 @@ to help you format your pages.
 ## 1. Titles and Headings
 
 Use # symbols to create titles and headings: 
-> # Title creates a main heading.
-> ## Subtitle creates a subheading.
-> ### Section creates a smaller section.
+> "#" for Title creates a main heading.
+> "##" for Subtitle creates a subheading.
+> "###" for Section creates a smaller section.
