@@ -39,10 +39,10 @@ Use numbers followed by a period.
 
 > 2. Second item
 
->>  2.1 Second item
+>>  2.1 First sub-item
 
->>  2.2 Second item
+>>  2.2 Second sub-item
 
->>  2.3 Second item
+>>  2.3 Third sub-item
 
 > 3. Third item
