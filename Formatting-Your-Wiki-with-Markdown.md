@@ -48,28 +48,28 @@ Use numbers followed by a period.
 > 3. Third item
 
 
-### Links
+## 4. Links
 
 You can create links to other Wiki pages or external websites.
 
 [GitHub Home](https://github.com)
 
 
-### Images
+## 5. Images
 
 To add images, use the following syntax:
 
 ![Alt text](image-url)
 
 
-### Code Blocks
+## 6. Code Blocks
 
 Use triple backticks (```) to create code blocks.
 
 print("Hello, GitHub Wiki!")
 
 
-### 7. Tables
+## 7. Tables
 
 You can create tables using the following syntax:
 
