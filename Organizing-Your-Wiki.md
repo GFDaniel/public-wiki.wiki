@@ -7,7 +7,7 @@ You can organize your Wiki into sections for easier navigation.
 To create a table of contents, add links to your main pages.
 
 Example:
-------------------
+
 Table of Contents
 - [Home](Home)
 - [Getting Started](Getting-Started)
