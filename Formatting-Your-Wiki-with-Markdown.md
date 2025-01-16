@@ -46,3 +46,34 @@ Use numbers followed by a period.
 >>  2.3 Third sub-item
 
 > 3. Third item
+
+
+### Links
+
+You can create links to other Wiki pages or external websites.
+
+[GitHub Home](https://github.com)
+
+
+### Images
+
+To add images, use the following syntax:
+
+![Alt text](image-url)
+
+
+### Code Blocks
+
+Use triple backticks (```) to create code blocks.
+
+print("Hello, GitHub Wiki!")
+
+
+### 7. Tables
+
+You can create tables using the following syntax:
+
+| Header 1 | Header 2 | Header 3 |
+|----------|----------|----------|
+| Data 1 | Data 2 | Data 3 |
+| Data A | Data B | Data C |
